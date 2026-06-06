@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>صيدلية البيلي</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; background-color: #f4f4f4; text-align: center; }
+        header { background-color: #d32f2f; color: white; padding: 20px; }
+        .slider { width: 100%; height: 350px; overflow: hidden; background: #ddd; }
+        .slider img { width: 100%; height: 100%; display: none; object-fit: contain; }
+        .active { display: block !important; }
+        .section-box { padding: 20px; background: white; margin: 10px; border-radius: 10px; }
+        .contact-btn { background: #d32f2f; color: white; padding: 15px; text-decoration: none; border-radius: 5px; display: inline-block; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<header><h1>صيدلية البيلي</h1></header>
+
+<div class="slider">
+    <img src="1780704311911.png" class="active">
+    <img src="1780704300498.png">
+    <img src="1780704295578.png">
+</div>
+
+<div class="section-box">
+    <h2>أقسامنا</h2>
+    <p>الأدوية - المستلزمات الطبية - العناية الشخصية - التوصيل السريع</p>
+</div>
+
+<div class="section-box">
+    <h2>اتصل بنا</h2>
+    <a href="tel:0100733540" class="contact-btn">اضغط للاتصال: 0100733540</a>
+</div>
+
+<script>
+    let slides = document.querySelectorAll('.slider img');
+    let i = 0;
+    setInterval(() => {
+        slides[i].classList.remove('active');
+        i = (i + 1) % slides.length;
+        slides[i].classList.add('active');
+    }, 3000);
+</script>
+</body>
+</html>
+
